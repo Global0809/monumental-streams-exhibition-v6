@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#141414">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Enter Monumental Streams. A cinematic atlas of six connected worlds by AICANFEEL.">
+  <link rel="icon" href="./brand/mark.svg" type="image/svg+xml">
+  <title>Monumental Streams — AICANFEEL</title>
+  <style>html,body,#phase-one-root{background:#141414;width:100%;height:100%;margin:0}html{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}#phase-one-root:empty,#phase-one-root>.ms-phase-one:not([data-view]){background:#141414 var(--p1-initial-image,none) center/cover no-repeat}noscript{color:#eee;font:1rem system-ui}noscript a{color:inherit}</style>
+  <script>(function requestFirstFrame(sceneFrames, covers, compact) {
+	const path = location.hash.slice(1).split("?")[0].split("/").filter(Boolean);
+	if (path[0] === "phase-1") path.shift();
+	const [view = "home", id] = path;
+	let imagePath;
+	if (path.length > 2) return;
+	if (!id && !compact && Object.hasOwn(sceneFrames, view)) {
+		imagePath = sceneFrames[view];
+		const url = new URL(imagePath, document.baseURI).href;
+		document.documentElement.style.setProperty("--p1-initial-image", "url(" + JSON.stringify(url) + ")");
+	} else if (id && [
+		"projects",
+		"project",
+		"case",
+		"lite",
+		"lite-project"
+	].includes(view) && Object.hasOwn(covers, id)) imagePath = covers[id];
+	else if (!id && (view === "lite" || compact && ["home", "projects"].includes(view))) imagePath = Object.values(covers)[0];
+	if (!imagePath) return;
+	const hint = document.createElement("link");
+	hint.rel = "preload";
+	hint.as = "image";
+	hint.fetchPriority = "high";
+	hint.href = imagePath;
+	document.head.append(hint);
+})({"home":"stage/plates/threshold.webp","projects":"stage/plates/mineral-1.webp","about":"stage/plates/ribbons-rise.webp","contact":"stage/plates/reach.webp"},{"living-atlas":"atlas-art/living-atlas.webp","mo-movies":"atlas-art/mo-movies.webp","mo-energy":"atlas-art/mo-energy.webp","mo-people":"atlas-art/mo-people.webp","myweb":"atlas-art/myweb.webp","monumental-kids":"atlas-art/guide-return.webp"},(function needsPrintLayout(width, height) {
+	if (width <= 0 || height <= 0) return false;
+	const ratio = width / height;
+	return width < 800 || height < 440 || ratio < 1.25 || ratio > 3;
+})(innerWidth,innerHeight))</script>
+  <script type="module" crossorigin src="./assets/index-DBC7kEGq.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DT91qfcz.css">
+</head>
+<body>
+  <div id="phase-one-root"></div>
+  <noscript><style>#phase-one-root{display:none}body:has(.p1-readable){overflow:auto;color:#dedede;background:#141414}.p1-readable{max-width:1050px;margin:0 auto;padding:clamp(20px,5vw,72px);font:16px/1.6 system-ui}.p1-readable h1,.p1-readable h2{line-height:1;letter-spacing:-.045em;text-transform:uppercase}.p1-readable h1{font-size:clamp(2.6rem,7vw,6rem)}.p1-readable article{display:grid;grid-template-columns:minmax(160px,35%) 1fr;gap:24px;padding:25px 0;border-top:1px solid #555}.p1-readable img{width:100%;height:auto}.p1-readable a{color:inherit}@media(max-width:590px){.p1-readable article{display:block}}</style><main class="p1-readable"><small>AICANFEEL</small><h1>Monumental Streams</h1><p>Six places to begin your visit. Enable JavaScript to enter the cinematic portal and explore the interactive gallery.</p><article><img src="./atlas-art/living-atlas.webp" width="480" height="240" loading="lazy" alt="Warm light traces the River Thames through a green relief map of London."><div><small>Places &amp; time</small><h2>Living Atlas</h2><p>A city becomes a way into history. Start in London, choose a place and open the records connected to it.</p><p>AICANFEEL will connect the map, the period and the source record so visitors can follow a discovery back to where it came from.</p></div></article><article><img src="./atlas-art/mo-movies.webp" width="480" height="240" loading="lazy" alt="A curling strip of analogue film glows amber against a dark background."><div><small>Moving image</small><h2>MO Movies</h2><p>A screening space inside Monumental Streams. Choose a film and move from the poster into the viewing experience.</p><p>AICANFEEL will develop the viewing experience around the material the owner clears for each release.</p></div></article><article><img src="./atlas-art/mo-energy.webp" width="480" height="240" loading="lazy" alt="Blue light passes through the layered, translucent surface of a cylindrical ice core."><div><small>The Grand Tour</small><h2>MO Energy</h2><p>Ten chapters connect inward reflection, Earth history, Antarctica, Agartha and the cosmos. The visitor returns with one action to take.</p><p>The client also described a rainforest practice space where visitors choose a place and a reflection theme. AICANFEEL’s illustrated visitor edition opens below.</p></div></article><article><img src="./atlas-art/mo-people.webp" width="480" height="240" loading="lazy" alt="A studio ribbon microphone stands against a warm acoustic panel."><div><small>People &amp; presence</small><h2>MO People</h2><p>Meet Nova Hart, the fictional musician in the supplied checkpoint. AICANFEEL’s studio portrait places her in a London recording booth. A fifteen-second film accompanies the study.</p><p>The checkpoint provides Nova’s creator profile. This study shows how a visitor moves from that profile into an illustrated studio and a short performance film.</p></div></article><article><img src="./atlas-art/myweb.webp" width="480" height="240" loading="lazy" alt="A red path connects several points in a silver wire network."><div><small>Personal collection</small><h2>MyWeb</h2><p>A personal space for gathering the things you found meaningful and remembering how they connect.</p><p>AICANFEEL will use the personal workspace to give discoveries a continuing thread across the wider project.</p></div></article><article><img src="./atlas-art/guide-return.webp" width="480" height="240" loading="lazy" alt="A river runs through a paper-cut forest toward a golden sun."><div><small>Learning &amp; discovery</small><h2>Monumental Kids</h2><p>A quieter introduction to discovery. A learner can look closely, make a choice and take the next step at their own pace.</p><p>AICANFEEL will review the intended audience, supervision and learning material with the owner before defining the full children’s experience.</p></div></article><p><a href="mailto:aicanfeel@gmail.com">Contact AICANFEEL</a></p></main></noscript>
+</body>
+</html>
